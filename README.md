@@ -6,7 +6,7 @@ This repository holds the downloadable apps. The apps are free to use; they are 
 
 ## Download
 
-Get the newest version from the [latest release](https://github.com/skysilence/mshare-releases/releases/latest):
+Get the newest version from the [latest release](https://github.com/AdPiece-app/mshare-releases/releases/latest):
 
 | Device | File | Needs |
 | --- | --- | --- |
@@ -31,7 +31,7 @@ Then add your server or share in the app. Help: [mshare.ad-piece.com/support](ht
 
 MShare 播放你自己服务器上的音乐和电影：自己架设的 [MShare 服务端](https://mshare.ad-piece.com/server)、NAS、WebDAV 或 SMB 共享，以及设备上已有的文件。
 
-到[最新版本](https://github.com/skysilence/mshare-releases/releases/latest)下载：
+到[最新版本](https://github.com/AdPiece-app/mshare-releases/releases/latest)下载：
 
 - iPhone 和 iPad：[App Store](https://apps.apple.com/app/id6847029205)（中国大陆商店暂未上架）。
 - Android：一般手机下载 `MShare-android-arm64-v8a.apk`；老的 32 位设备和电视盒子下载 `armeabi-v7a`。需要 Android 9 以上。
