@@ -1,6 +1,6 @@
 # MShare
 
-MShare plays the music and films you keep on your own server: an [MShare server](https://mshare.ad-piece.com/server) you run yourself, a NAS or any WebDAV or SMB share, or files already on your device.
+MShare plays the music and films you keep on your own server: an [MShare server](https://mshareplayer.app/server) you run yourself, a NAS or any WebDAV or SMB share, or files already on your device.
 
 This repository holds the downloadable apps. The apps are free to use; they are not open source.
 
@@ -25,11 +25,11 @@ Get the newest version from the [latest release](https://github.com/AdPiece-app/
 - **Windows**: run the installer (no administrator rights needed). The app is not code-signed yet, so Windows may say "Windows protected your PC": choose *More info → Run anyway*. The zip needs no installing: unpack it and start `MShare.exe`.
 - **Mac**: open the disk image and drag MShare to Applications. The app is notarized by Apple.
 
-Then add your server or share in the app. Help: [mshare.ad-piece.com/support](https://mshare.ad-piece.com/support) · Privacy: [mshare.ad-piece.com/privacy](https://mshare.ad-piece.com/privacy) · Contact: contact@ad-piece.com
+Then add your server or share in the app. Help: [mshareplayer.app/support](https://mshareplayer.app/support) · Privacy: [mshareplayer.app/privacy](https://mshareplayer.app/privacy) · Contact: contact@ad-piece.com
 
 ## 中文说明
 
-MShare 播放你自己服务器上的音乐和电影：自己架设的 [MShare 服务端](https://mshare.ad-piece.com/server)、NAS、WebDAV 或 SMB 共享，以及设备上已有的文件。
+MShare 播放你自己服务器上的音乐和电影：自己架设的 [MShare 服务端](https://mshareplayer.app/zh/server)、NAS、WebDAV 或 SMB 共享，以及设备上已有的文件。
 
 到[最新版本](https://github.com/AdPiece-app/mshare-releases/releases/latest)下载：
 
